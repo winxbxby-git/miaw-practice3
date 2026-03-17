@@ -1,57 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-<title>Surescripts Integration Portal</title>
-<script src="guard.js"></script> 
-<link rel="stylesheet" href="style.css">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+    <title>Surescripts Integration Portal</title>
+    
+    <script src="guard.js"></script> 
+    
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav>
-<div class="logo">Surescripts<span>Partner</span></div>
-<ul class="nav-links">
-<li><a href="index.html">Home</a></li>
-<li><a href="solutions.html">Solutions</a></li>
-</ul>
-</nav>
- 
+    <nav>
+        <div class="logo">Surescripts<span>Partner</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+        </ul>
+    </nav>
+
     <header class="hero">
-<div class="container">
-<h1>The Backbone of Prescription Data</h1>
-<p>Connecting doctors, pharmacies, and health plans to improve patient safety and lower costs through real-time digital intelligence.</p>
-<div class="stats-grid">
-<div class="stat"><strong>Billions</strong><span>Transactions Annually</span></div>
-<div class="stat"><strong>National</strong><span>Scale Network</span></div>
-<div class="stat"><strong>Real-Time</strong><span>Clinical Insights</span></div>
-</div>
-</div>
-</header>
- 
+        <div class="container">
+            <h1>The Backbone of Prescription Data</h1>
+            <p>Connecting doctors, pharmacies, and health plans to improve patient safety and lower costs through real-time digital intelligence.</p>
+            <div class="stats-grid">
+                <div class="stat"><strong>Billions</strong><span>Transactions Annually</span></div>
+                <div class="stat"><strong>National</strong><span>Scale Network</span></div>
+                <div class="stat"><strong>Real-Time</strong><span>Clinical Insights</span></div>
+            </div>
+        </div>
+    </header>
+
     <section class="container info-section">
-<h2>Why Surescripts Matters</h2>
-<p>Before Surescripts, healthcare relied on faxes and paper. Today, we enable a seamless, electronic ecosystem that touches the majority of U.S. prescriptions.</p>
-<div class="grid">
-<div class="card">
-<h3>Reduce Errors</h3>
-<p>Eliminate handwritten scripts and manual entry mistakes.</p>
-</div>
-<div class="card">
-<h3>Speed up Care</h3>
-<p>Prescriptions reach pharmacies instantly, reducing patient wait times.</p>
-</div>
-<div class="card">
-<h3>Price Transparency</h3>
-<p>See insurance coverage and patient costs at the point of care.</p>
-</div>
-</div>
-</section>
- 
+        <h2>Why Surescripts Matters</h2>
+        <p>Before Surescripts, healthcare relied on faxes and paper. Today, we enable a seamless, electronic ecosystem that touches the majority of U.S. prescriptions.</p>
+        <div class="grid">
+            <div class="card">
+                <h3>Reduce Errors</h3>
+                <p>Eliminate handwritten scripts and manual entry mistakes.</p>
+            </div>
+            <div class="card">
+                <h3>Speed up Care</h3>
+                <p>Prescriptions reach pharmacies instantly, reducing patient wait times.</p>
+            </div>
+            <div class="card">
+                <h3>Price Transparency</h3>
+                <p>See insurance coverage and patient costs at the point of care.</p>
+            </div>
+        </div>
+    </section>
+
     <footer>&copy; 2026 Surescripts Implementation Portal</footer>
-<script type='text/javascript'>
+	
+	<script type='text/javascript'>
 	 window.addEventListener("onEmbeddedMessagingReady", () => {
         console.log(">>> Salesforce Messaging is Ready. Attempting to pass hardcoded email...");
+        
         try {
             embeddedservice_bootstrap.prechatAPI.setVisiblePrechatFields({
 			    "_email": { "value": "acc2con1@gmail.com", "isEditableByEndUser": false },
@@ -63,12 +67,14 @@
 			embeddedservice_bootstrap.prechatAPI.setHiddenPrechatFields({
 				"isProduction" : "true"
 			});
+			
             console.log(">>> setVisiblePrechatFields has been called.");
         } catch (e) {
             console.error(">>> Error calling Prechat API:", e);
         }
     });
-	  <script type='text/javascript'>
+	
+	    <script type='text/javascript'>
 	function initEmbeddedMessaging() {
 		try {
 			embeddedservice_bootstrap.settings.language = 'en_US'; // For example, enter 'en' or 'en-US'
