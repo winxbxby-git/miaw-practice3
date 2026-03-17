@@ -68,23 +68,26 @@
             console.error(">>> Error calling Prechat API:", e);
         }
     });
-	    function initEmbeddedMessaging() {
-	        try {
-	            embeddedservice_bootstrap.settings.language = 'en_US';
-	            embeddedservice_bootstrap.init(
-	                '00Dg5000003u7V4',
-	                'Service_Agent_Messaging_Channel',
-	                'https://orgfarm-4b6420968b-dev-ed.develop.my.site.com/ESWServiceAgentMessagin1773035206894',
-	                {
-	                    scrt2URL: 'https://orgfarm-4b6420968b-dev-ed.develop.my.salesforce-scrt.com'
-	                }
-	            );
-	        } catch (err) {
-	            console.error('Error loading Embedded Messaging: ', err);
-	        }
-	    };
+	  <script type='text/javascript'>
+	function initEmbeddedMessaging() {
+		try {
+			embeddedservice_bootstrap.settings.language = 'en_US'; // For example, enter 'en' or 'en-US'
+
+			embeddedservice_bootstrap.init(
+				'00DdM00000r3nAn',
+				'Workbench_Channel_2',
+				'https://orgfarm-0e5a423591-dev-ed.develop.my.site.com/ESWWorkbenchChannel21773423222493',
+				{
+					scrt2URL: 'https://orgfarm-0e5a423591-dev-ed.develop.my.salesforce-scrt.com'
+				}
+			);
+		} catch (err) {
+			console.error('Error loading Embedded Messaging: ', err);
+		}
+	};
 </script>
-<script type='text/javascript' src='https://orgfarm-4b6420968b-dev-ed.develop.my.site.com/ESWServiceAgentMessagin1773035206894/assets/js/bootstrap.min.js%27 onload='initEmbeddedMessaging()'></script>
+<script type='text/javascript' src='https://orgfarm-0e5a423591-dev-ed.develop.my.site.com/ESWWorkbenchChannel21773423222493/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
+
 <script src="auth.js"></script>
 </body>
 </html>
